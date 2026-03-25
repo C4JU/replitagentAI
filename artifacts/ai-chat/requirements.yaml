@@ -1,0 +1,13 @@
+packages:
+  "framer-motion": "Animations for page transitions and chat bubbles"
+  "react-markdown": "Render markdown in AI responses"
+  "remark-gfm": "GitHub flavored markdown for tables and lists"
+  "date-fns": "Date formatting for chat history grouping"
+  "lucide-react": "Icons"
+
+images: []
+
+notes:
+  - "App is designed to be embedded in an iframe (CADEMI), so it uses a strict dark theme to blend in."
+  - "Assuming shadcn/ui components exist in src/components/ui/ based on the provided directory structure."
+  - "Using generic Lucide icons for AI providers as brand SVGs are not available."
