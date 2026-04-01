@@ -45,16 +45,24 @@ export async function verifyCademiUser(email: string): Promise<{ valid: boolean;
     }
 
     const data: CademiApiResponse = await response.json();
+    logger.info({ cademiResponse: data }, "CADEMI API response");
 
     if (!data.success || !data.data) {
       return null;
     }
 
-    const user: CademiUser = data.data;
+    const userData = Array.isArray(data.data) ? data.data[0] : data.data;
+    if (!userData) {
+      return null;
+    }
+
+    const userName = userData.nome || userData.name || userData.email || email.split("@")[0];
+    const userId = userData.id || 0;
+
     return {
       valid: true,
-      name: user.nome,
-      cademiId: user.id,
+      name: userName,
+      cademiId: userId,
     };
   } catch (error) {
     logger.error({ error, email }, "Failed to verify user with CADEMI");
