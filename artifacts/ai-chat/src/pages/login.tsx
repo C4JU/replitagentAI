@@ -53,9 +53,9 @@ export default function Login() {
           </div>
 
           <div className="text-center mt-6 mb-8">
-            <h1 className="text-2xl font-display font-bold text-foreground mb-2">AI Chat Hub</h1>
+            <h1 className="text-2xl font-display font-bold text-foreground mb-2">Frons AI</h1>
             <p className="text-muted-foreground text-sm">
-              Acesso exclusivo para alunos CADEMI
+              Acesso exclusivo para alunos Frons
             </p>
           </div>
 
@@ -108,7 +108,7 @@ export default function Login() {
 
           <div className="mt-8 pt-6 border-t border-border/50 text-center">
             <p className="text-xs text-muted-foreground/60">
-              O acesso é liberado automaticamente após a compra do produto na CADEMI.
+              O acesso é liberado automaticamente após a compra do produto na Frons.
             </p>
           </div>
         </div>

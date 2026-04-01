@@ -20,7 +20,7 @@ router.post("/auth/login", async (req, res): Promise<void> => {
     const cademiResult = await verifyCademiUser(email);
 
     if (!cademiResult || !cademiResult.valid) {
-      res.status(401).json({ error: "Email não encontrado na plataforma CADEMI" });
+      res.status(401).json({ error: "Email não encontrado na plataforma Frons" });
       return;
     }
 

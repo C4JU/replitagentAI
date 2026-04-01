@@ -35,7 +35,7 @@ export function useAuth() {
         toast({
           variant: "destructive",
           title: "Acesso Negado",
-          description: err.message || "Email não encontrado ou sem permissão na CADEMI.",
+          description: err.message || "Email não encontrado ou sem permissão na Frons.",
         });
       }
     }

@@ -109,7 +109,7 @@ export default function ChatLayout() {
           
           <div className="md:hidden">
             {/* Mobile menu trigger could go here */}
-            <span className="font-display font-bold text-primary">AI Hub</span>
+            <span className="font-display font-bold text-primary">Frons AI</span>
           </div>
         </header>
 
