@@ -51,12 +51,12 @@ export async function verifyCademiUser(email: string): Promise<{ valid: boolean;
       return null;
     }
 
-    const userData = Array.isArray(data.data) ? data.data[0] : data.data;
+    const userData = data.data?.usuario || (Array.isArray(data.data) ? data.data[0] : data.data);
     if (!userData) {
       return null;
     }
 
-    const userName = userData.nome || userData.name || userData.email || email.split("@")[0];
+    const userName = userData.nome || userData.name || email.split("@")[0];
     const userId = userData.id || 0;
 
     return {
